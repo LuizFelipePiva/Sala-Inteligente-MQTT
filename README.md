@@ -22,7 +22,7 @@ No PowerShell, dentro desta pasta:
 
 ou
 
-Exucte o arquivo abrir_sala.bat
+Execute o arquivo abrir_sala.bat
 
 Use o terminal **Painel da Sala** para enviar comandos. Os outros terminais mostram cada item recebendo comandos e publicando status via MQTT.
 
